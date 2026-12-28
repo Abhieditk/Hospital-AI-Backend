@@ -18,7 +18,7 @@ let currentState = {
 };
 
 // const API_PREFIX = window.location.origin.includes('localhost') || window.location.origin.includes('127.0.0.1')
-const API_PREFIX = "http://127.0.0.1:8000/api/v1";
+const API_PREFIX = "https://hospital-ai-backend-hmhf.onrender.com/api/v1";
 
 // ---- Supabase realtime setup ----
 let supabaseClient = null;
